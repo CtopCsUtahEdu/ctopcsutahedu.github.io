@@ -1,0 +1,681 @@
+- title: "Performance-Portable Tensor Transpositions in MLIR"
+  link: "https://doi.org/10.1007/978-3-032-02436-7_9"
+  authors:
+    - "Mahesh Lakshminarasimhan"
+    - "Mahesh Ravishankar"
+    - "Mary Hall"
+    - "P. Sadayappan"
+  details: "Languages and Compilers for Parallel Computing, 2025."
+
+- title: "Sparsified Preconditioned Conjugate Gradient Solver on GPUs"
+  link: "https://doi.org/10.1145/3712285.3759796"
+  authors:
+    - "Da Ma"
+    - "Khalid Ahmad"
+    - "Kazem Cheshmi"
+    - "Hari Sundar"
+    - "Mary Hall"
+  details: "In Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis (SC), Nov. 2025."
+
+- title: "Integrating ytopt and libEnsemble to autotune OpenMC"
+  link: "https://doi.org/10.1177/10943420241286476"
+  authors:
+    - "Xingfu Wu"
+    - "John R. Tramm"
+    - "Jeffrey Larson"
+    - "John-Luke Navarro"
+    - "Prasanna Balaprakash"
+    - "Brice Videau"
+    - "Michael Kruse"
+    - "Paul Hovland"
+    - "Valerie Taylor"
+    - "Mary Hall"
+  details: "International Journal of High Performance Computing Applications, 39(1):79–103, 2025."
+
+- title: "Bricks: A high-performance portability layer for computations on block-structured grids"
+  link: "https://doi.org/10.1177/10943420241268288"
+  authors:
+    - "Mahesh Lakshminarasimhan"
+    - "Oscar Antepara"
+    - "Tuowen Zhao"
+    - "Benjamin Sepanski"
+    - "Protonu Basu"
+    - "Hans Johansen"
+    - "Mary Hall"
+    - "Samuel Williams"
+  details: "International Journal of High Performance Computing Applications, 38(6), 2024."
+
+- title: "An NSF REU Site Based on Trust and Reproducibility of Intelligent Computation: Experience Report"
+  link: "https://doi.org/10.1145/3624062.3624100"
+  authors:
+    - "Mary Hall"
+    - "Ganesh Gopalakrishnan"
+    - "Eric Eide"
+    - "Johanna Cohoon"
+    - "Jeff Phillips"
+    - "Mu Zhang"
+    - "Shireen Elhabian"
+    - "Aditya Bhaskara"
+    - "Harvey Dam"
+    - "Artem Yadrov"
+    - "Tushar Kataria"
+    - "Amir Mohammad Tavakkoli"
+    - "Sameeran Joshi"
+    - "Mokshagna Sai Teja Karanam"
+  details: "In Proceedings of the 54th ACM Technical Symposium on Computer Science Education, 2023."
+
+- title: "Performance Portability Evaluation of Blocked Stencil Computations on GPUs"
+  link: "https://doi.org/10.1145/3624062.3624177"
+  authors:
+    - "Oscar Antepara"
+    - "Samuel Williams"
+    - "Hans Johansen"
+    - "Tuowen Zhao"
+    - "Samantha Hirsch"
+    - "Priya Goyal"
+    - "Mary Hall"
+  details: "In Proceedings of the 2023 International Workshop on Performance, Portability and Productivity in HPC (P3HPC), 2023."
+
+- title: "Transfer-Learning-Based Autotuning Using Gaussian Copula"
+  link: "https://doi.org/10.1145/3577193.3593712"
+  authors:
+    - "Thomas Randall"
+    - "Jaehoon Koo"
+    - "Brice Videau"
+    - "Michael Kruse"
+    - "Xingfu Wu"
+    - "Paul Hovland"
+    - "Mary Hall"
+    - "Rong Ge"
+    - "Prasanna Balaprakash"
+  details: "In Proceedings of the 37th ACM International Conference on Supercomputing (ICS), 2023."
+
+- title: "Code Synthesis for Sparse Tensor Format Conversion and Optimization"
+  link: "https://doi.org/10.1145/3579990.3580021"
+  authors:
+    - "Tobi Popoola"
+    - "Tuowen Zhao"
+    - "Aaron St. George"
+    - "Kalyan Bhetwal"
+    - "Michelle Mills Strout"
+    - "Mary Hall"
+    - "Catherine Olschanowsky"
+  details: "In Proceedings of the 21st ACM/IEEE International Symposium on Code Generation and Optimization (CGO), 2023."
+
+- title: "Efficiently Learning Locality Optimizations by Decomposing Transformation Domains"
+  link: "https://doi.org/10.1145/3578360.3580272"
+  authors:
+    - "Tharindu Rusira Patabandi"
+    - "Mary Hall"
+  details: "In Proceedings of the 32nd ACM SIGPLAN International Conference on Compiler Construction (CC), 2023."
+
+- title: "Improving Communication by Optimizing On-Node Data Movement with Data Layout"
+  link: "https://dl.acm.org/doi/abs/10.1145/3437801.3441598"
+  authors:
+    - "Tuowen Zhao"
+    - "Mary Hall"
+    - "Hans Johansen"
+    - "Samuel Williams"
+  details: "In Proceedings of the 26th ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming (PPoPP). Mar. 2021"
+
+- title: "Data-Driven Mixed Precision Sparse Matrix Vector Multiplication for GPUs"
+  link: "https://dl.acm.org/doi/10.1145/3371275"
+  authors:
+    - "Khalid Ahmad"
+    - "Hari Sundar"
+    - "Mary Hall"
+  details: "ACM Transactions on Architectures and Code Optimization 16(5), Dec. 2019."
+
+- title: "Exploiting Reuse and Vectorization in Blocked Stencil Computations on CPUs and GPUs"
+  link: "https://dl.acm.org/doi/abs/10.1145/3295500.3356210"
+  authors:
+    - "T. Zhao"
+    - "S. Williams"
+    - "M. Hall"
+    - "H. Johansen"
+  details: "International Conference on Supercomputing, Networking, Storage and Analysis (SC), Nov. 2019."
+
+- title: "SWIRL: High-Performance Many-Core CPU Code Generation for Deep Neural Networks"
+  link: "https://journals.sagepub.com/doi/full/10.1177/1094342019866247"
+  authors:
+    - "Anand Venkat"
+    - "Tharindu Rusira"
+    - "Raj Barik"
+    - "Mary Hall"
+    - "Leonard Truong"
+  details: "International Journal of High-Performance Computing Applications, 33(6), 2019."
+
+- title: "Sparse Computation Data Dependence Simplification for Efficient Compiler-Generated Inspectors"
+  link: "https://dl.acm.org/doi/abs/10.1145/3314221.3314646"
+  authors:
+    - "M. Mohammadi"
+    - "K. Cheshmi"
+    - "E. Davis"
+    - "M. Hall"
+    - "M. Dehnavi"
+    - "P. Nandy"
+    - "C. Olschanowsky"
+    - "A. Venkat"
+    - "T. Yuki"
+    - "M. Strout"
+  details: "Proceedings of the ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), June 2019."
+
+- title: "The Sparse Polyhedral Framework: Composing Compiler-Generated Inspector-Executor Code"
+  link: "https://ieeexplore.ieee.org/abstract/document/8436444"
+  authors:
+    - "M. M. Strout"
+    - "M. Hall"
+    - "C. Olschanowsky"
+  details: "Proceedings of the IEEE 106(11):1921–1934, Nov. 2018."
+
+- title: "Autotuning in High-Performance Computing Applications"
+  link: "https://ieeexplore.ieee.org/abstract/document/8423171/"
+  authors:
+    - "Prasanna Balaprakash"
+    - "Jack Dongarra"
+    - "Todd Gamblin"
+    - "Mary Hall"
+    - "Jeffrey K. Hollingsworth"
+    - "Boyana Norris"
+    - "Richard Vuduc"
+  details: "Proceedings of the IEEE 106(11):2068–2083, Nov. 2018."
+
+- title: "Delivering performance-portable stencil computations on CPUs and GPUs using Bricks"
+  link: "https://ieeexplore.ieee.org/abstract/document/8639931"
+  authors:
+    - "Tuowen Zhao"
+    - "Samuel Williams"
+    - "Mary Hall"
+    - "Hans Johansen"
+  details: "In 2018 IEEE/ACM International Workshop on Performance, Portability and Productivity in HPC (P3HPC), Nov. 2018."
+
+- title: "ABSTRACTIONS AND STRATEGIES FORADAPTIVE PROGRAMMING"
+  link: "https://collections.lib.utah.edu/details?id=1344529&q=Abstractions+and+strategies+for+adaptive+programming"
+  authors:
+    - "Saurav Muralidharan"
+  details: "Doctorals thesis, 2016."
+
+- title: "AN INTEGRATED COMPILER AND RUNTIMEFRAMEWORK FOR SPARSE MATRIX CODES"
+  link: "https://collections.lib.utah.edu/details?id=1344743&q=n+integrated+compiler+and+runtime+framework+for+sparse+matrix+codes"
+  authors:
+    - "Anand Venkat"
+  details: "Doctorals thesis, 2016."
+
+- title: "Automating Wavefront Parallelization for Sparse Matrix Codes"
+  link: "https://ieeexplore.ieee.org/abstract/document/7877119/"
+  authors:
+    - "A. Venkat"
+    - "M. Mohamadi"
+    - "J. Park"
+    - "R. Barik"
+    - "H. Rong"
+    - "M. Strout"
+    - "M. Hall"
+  details: "International Conference on Supercomputing, Networking, Storage and Analysis (SC), Nov. 2016, Best Paper Finalist."
+
+- title: "A Novel Variable-Blocking Representation for Efficient Sparse Matrix-Vector Multiply on GPUs"
+  link: "https://www.semanticscholar.org/paper/A-Novel-Variable-Blocking-Representation-for-Sparse-Zhao-Patabandi/16188762c2f6da6ce7b04c15dc1ffbaf2afdbbbb?p2df"
+  authors:
+    - "T. Zhao"
+    - "T. Rusira"
+    - "K. Ahmad"
+    - "M. Hall"
+  details: "(poster), SC16, November, 2016."
+
+- title: "COMPILER OPTIMIZATIONS AND AUTOTUNINGFOR STENCILS AND GEOMETRIC MULTIGRID"
+  link: "https://collections.lib.utah.edu/details?id=197634&q=Compiler+optimizations+and+autotuning+for+stencils+and+geometric+multigrid"
+  authors:
+    - "Protonu Basu"
+  details: "Doctorals thesis, 2016."
+
+- title: "Optimizing LOBPCG: Sparse Matrix Loop and Data Transformations in Action"
+  link: "https://link.springer.com/chapter/10.1007/978-3-319-52709-3_17"
+  authors:
+    - "K. Ahmad"
+    - "A. Venkat"
+    - "M. Hall"
+  details: "Lecture Notes in Computer Science, 2017, Volume 10136, Languages and Compilers for Parallel Computing 2016, Springer Verlag, Pages 221-231"
+
+- title: "Loop and Data Transformations for Sparse Matrix Code"
+  link: "http://dl.acm.org/citation.cfm?id=2738003"
+  authors:
+    - "Anand Venkat"
+    - "Mary Hall"
+    - "Michelle Strout"
+  details: "Proceedings of the 36th ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), June, 2015."
+
+- title: "PERFORMANCE MODELING FORARCHITECTURAL ANDPROGRAM ANALYSIS"
+  link: "https://collections.lib.utah.edu/details?id=197272&facet_setname_s=%22ir_etd%22&q=Mary+W.+Hall+thesis&year_start=1998&year_end=2020&facet_type_t=%22Text%22"
+  authors:
+    - "Yu Jung Lo"
+  details: "Masters thesis, 2015."
+
+- title: "Nitro: A Framework for Adaptive Code Variant Tuning"
+  link: "https://ieeexplore.ieee.org/abstract/document/6877283/"
+  authors:
+    - "S. Muralidharan"
+    - "M. Shantharam"
+    - "M. Hall"
+    - "M. Garland"
+    - "B. Catanzaro"
+  details: "Proceedings of the International Parallel and Distributed Processing Symposium, May, 2014."
+
+- title: "USING AUTOTUNING FOR ACCELERATINGTENSOR CONTRACTION ON GRAPHICSPROCESSING UNITS (GPUS)"
+  link: "https://collections.lib.utah.edu/details?id=196897&facet_setname_s=%22ir_etd%22&q=Mary+W.+Hall+thesis&year_start=1998&year_end=2020&facet_type_t=%22Text%22"
+  authors:
+    - "Axel Y. Rivera"
+  details: "Masters thesis, 2014."
+
+- title: "Non-affine Extensions to Polyhedral Code Generation"
+  link: "https://dl.acm.org/doi/abs/10.1145/2581122.2544141"
+  authors:
+    - "A. Venkat"
+    - "M. Shantharam"
+    - "M. Hall"
+    - "M. M. Strout"
+  details: "Proceedings of the International Conference on Code Generation and Optimization, Feb. 2014."
+
+- title: "Compiler Generation and Autotuning of Communication-Avoiding Operators for Geometric Multigrid"
+  link: "https://ieeexplore.ieee.org/abstract/document/6799131"
+  authors:
+    - "P. Basu"
+    - "S. Williams"
+    - "B. Van Straalen"
+    - "A. Venkat"
+    - "L. Oliker"
+    - "M. Hall"
+  details: "High Performance Computing Conference (HiPC), December 2013."
+
+- title: "Towards Making Autotuning Mainstream"
+  link: "https://journals.sagepub.com/doi/full/10.1177/1094342013493644"
+  authors:
+    - "P. Basu"
+    - "M. Hall"
+    - "M. Khan"
+    - "S. Maindola"
+    - "S. Muralidharan"
+    - "S. Ramalingam"
+    - "A. Rivera"
+    - "M. Shantharam"
+    - "A. Venkat"
+  details: "International Journal of High Performance Computing Applications, 27(4), November 2013."
+
+- title: "A script-based autotuning compiler system to generate high-performance CUDA code"
+  link: "https://dl.acm.org/doi/abs/10.1145/2400682.2400690"
+  authors:
+    - "M. Khan"
+    - "P. Basu"
+    - "G. Rudy"
+    - "M. Hall"
+    - "C. Chen"
+    - "J. Chame"
+  details: "ACM Transactions on Architecture and Code Optimization, 9(4), January 2013."
+
+- title: "Hierarchical parallelization and optimization of high-order stencil computations on multicore clusters"
+  link: "https://link.springer.com/article/10.1007/s11227-012-0764-z"
+  authors:
+    - "H. Dursun"
+    - "M. Kunaseth"
+    - "K. Nomura"
+    - "J. Chame"
+    - "R.F. Lucas"
+    - "C. Chen"
+    - "M. Hall"
+    - "R.K. Kalia"
+    - "A. Nakano"
+    - "P. Vashishta"
+  details: "The Journal of Supercomputing, 62(2):946-966, December 2012."
+
+- title: "Understanding ACMs Past"
+  link: "https://dl.acm.org/doi/fullHtml/10.1145/2380656.2380657"
+  authors:
+    - "M. Hall"
+  details: "Communications of the ACM, 55(12), December 2012."
+
+- title: "IMPROVING HIGH-PERFORMANCE SPARSELIBRARIES USING COMPILER ASSISTEDSPECIALIZATION: A PETSC (PORTABLE,EXTENSIBLE TOOLKIT FOR SCIENTIFICCOMPUTATION) CASE STUDY"
+  link: "https://collections.lib.utah.edu/details?id=194856&facet_setname_s=%22ir_etd%22&q=Mary+W.+Hall+thesis&year_start=1998&year_end=2020&facet_type_t=%22Text%22"
+  authors:
+    - "Shreyas Ramalingam"
+  details: "Masters thesis, 2012."
+
+- title: "Improving High-Performance Sparse Libraries using Compiler-Assisted Specialization : A PETSc Case Study"
+  link: "https://ieeexplore.ieee.org/abstract/document/6270683"
+  authors:
+    - "Shreyas Ramalingam"
+    - "M. Hall"
+    - "C. Chen"
+  details: "Workshop on High-Level Parallel Programming Models and Supportive Environments (HIPS), held in conjunction with International Parallel and Distributed Processing Symposium, May 2012"
+
+- title: "Analyzing the effect of compiler optimizations on application reliability"
+  link: "https://ieeexplore.ieee.org/abstract/document/6114178"
+  authors:
+    - "M. Demertzi"
+    - "M. Annavaram"
+    - "M. Hall"
+  details: "Proceedings of the IEEE International Symposium on Workload Characterization, Nov., 2011"
+
+- title: "Understanding the Behavior of Pthread Applications on Non-Uniform Cache Architectures"
+  link: "https://ieeexplore.ieee.org/abstract/document/6113802"
+  authors:
+    - "G. S. Sachdev"
+    - "K. Sudan"
+    - "M. W. Hall"
+    - "R. Balasubramonian"
+  details: "(poster paper), In Proceedings of the International Conference on Parallel Architectures and Compilation Techniques, Oct. 2011"
+
+- title: "Generating High Performance Libraries using CHiLL and Autotuning"
+  link: null
+  authors:
+    - "S. Ramalingam"
+    - "M. Hall"
+  details: "(poster), International Workshop on Languages and Compilers for Parallel Computing, Sept. 2011"
+
+- title: "Auto-tuning Full Applications: A Case Study"
+  link: "https://journals.sagepub.com/doi/abs/10.1177/1094342011414744"
+  authors:
+    - "A. Tiwari"
+    - "C. Chen"
+    - "C. Liao"
+    - "J. Chame"
+    - "J. Hollingsworth"
+    - "M. Hall"
+    - "D. Quinlan"
+  details: "International Journal of High Performance Computing Applications, 25(3):286-294, Aug. 2011"
+
+- title: "Domain-Specific Optimization of Signal Recognition Targeting FPGAs"
+  link: "https://dl.acm.org/doi/abs/10.1145/1968502.1968508"
+  authors:
+    - "M. Demertzi"
+    - "P.C. Diniz"
+    - "M.W. Hall"
+    - "A.C. Gilbert"
+    - "Y.Wang"
+  details: "ACM Transactions on Reconfigurable Technology and Systems, 4(2), May, 2011"
+
+- title: "Evaluating graph coloring on GPUs"
+  link: "https://dl.acm.org/doi/abs/10.1145/1941553.1941597"
+  authors:
+    - "P. Grosset"
+    - "P. Zhu"
+    - "S. Liu"
+    - "S. Venkatasubramanian"
+    - "M. Hall"
+  details: "In Proceedings of the 16th ACM symposium on Principles and practice of parallel programming (PPoPP 11), Feb. 2011. Received runner-up for Best Student Poster."
+
+- title: "EigenCFA: Accelerating Flow Analysis with GPUs"
+  link: "https://dl.acm.org/doi/abs/10.1145/1925844.1926445"
+  authors:
+    - "T. Prabhu"
+    - "S. Ramalingam"
+    - "M. Might"
+    - "M. Hall"
+  details: "In ACM SIGPLAN Principles of Programming Languages, Jan. 2011"
+
+- title: "A Programming Language Interface to Describe Transformations and Code Generation"
+  link: "https://link.springer.com/chapter/10.1007/978-3-642-19595-2_10"
+  authors:
+    - "G. Rudy"
+    - "M. Khan"
+    - "M. Hall"
+    - "C. Chen"
+    - "J. Chame"
+  details: "Lecture Notes in Computer Science, 2011, Volume 6548, Languages and Compilers for Parallel Computing, Springer Verlag, Pages 136-150"
+
+- title: "Languages and Compilers for Autotuning"
+  link: "https://www.taylorfrancis.com/books/e/9780429149900/chapters/10.1201/b10509-14"
+  authors:
+    - "M.W. Hall"
+    - "J. Chame"
+  details: "In Performance Tuning of Scientic Applications, edited by David Bailey, Robert F. Lucas and Sam Williams. Taylor and Francis publishers, Nov. 2010."
+
+- title: "CUDA-CHiLL: Using Compiler-Based Autotuning to Generate High-Performance GPU Libraries"
+  link: null
+  authors:
+    - "M. Khan"
+    - "G. Rudy"
+    - "C. Chen"
+    - "M. Hall"
+    - "J. Chame"
+  details: "(poster) SC’10, Nov. 2010"
+
+- title: "Automatic High-Performance GPU code Generation using CUDA-CHiLL"
+  link: null
+  authors:
+    - "Malik Khan"
+    - "Jacqueline Chame"
+    - "Gabe Rudy"
+    - "Chun Chen"
+    - "Mary Hall"
+    - "Mark Hall"
+  details: "(poster) Nvidia GPU Technology Conference, Sept. 2010"
+
+- title: "CUDA-CHILL: A PROGRAMMING LANGUAGE INTERFACE FOR GPGPU OPTIMIZATIONS AND CODE GENERATION"
+  link: "https://collections.lib.utah.edu/details?id=192188&facet_school_or_college_t=%22School+of+Computing%22&facet_setname_s=ir_etd"
+  authors:
+    - "Gabe Rudy"
+  details: "Masters thesis, 2010."
+
+- title: "Takagi Factorization on GPU using CUDA"
+  link: "https://www.semanticscholar.org/paper/Takagi-Factorization-on-GPU-using-CUDA-Sachdev-Vanjani/6b925d8a8c024804993348c77f3c59f60f7742b2?p2df"
+  authors:
+    - "Gagandeep S. Sachdev"
+    - "Vishay Vanjani"
+    - "Mary W. Hall"
+  details: "(poster paper), Symposium on Application Accelerators for High Performance Computing, July, 2010"
+
+- title: "GPU Accelerated Particle System for Triangulated Surface Meshes"
+  link: "http://saahpc.ncsa.illinois.edu/10/papers/paper_41.pdf"
+  authors:
+    - "B. Peterson"
+    - "M. Datar"
+    - "M. Hall"
+    - "R. Whitaker"
+  details: "(poster paper), Symposium on Application Accelerators for High Performance Computing, July, 2010."
+
+- title: "Autotuning and Specialization: Speeding up Nek5000 with Compiler Technology"
+  link: "https://dl.acm.org/doi/10.1145/1810085.1810120"
+  authors:
+    - "Jaewook Shin"
+    - "Mary W. Hall"
+    - "Jacqueline Chame"
+    - "Chun Chen"
+    - "Paul Fischer"
+    - "Paul D. Hovland"
+  details: "International Conference on Supercomputing, June, 2010."
+
+- title: "Parameterized specification, configuration and execution of data-intensive scientific work-flows"
+  link: "https://link.springer.com/article/10.1007%2Fs10586-010-0133-8"
+  authors:
+    - "V.S. Kumar"
+    - "T. Kurc"
+    - "V. Ratnakar"
+    - "J. Kim"
+    - "G. Mehta"
+    - "K. Vahi"
+    - "Y.L. Nelson"
+    - "P. Sadayappan"
+    - "E. Deelman"
+    - "Y. Gil"
+    - "M. Hall"
+    - "J. Saltz"
+  details: "Cluster Computing, April 2010."
+
+- title: "Autotuning and Specialization: Speeding up Matrix Multiply for Small Matrices with Compiler Technology"
+  link: "https://link.springer.com/chapter/10.1007/978-1-4419-6935-4_20"
+  authors:
+    - "Jaewook Shin"
+    - "Mary W. Hall"
+    - "Jacqueline Chame"
+    - "Chun Chen"
+    - "Paul D. Hovland"
+  details: "Software Automatic Tuning: from concepts to state-of-the-art results, edited by Keita Teranishi, John Cavazos, Ken Naono and Reiji Suda, Springer-Verlag Publishers, 2010, Pages 353-370"
+
+- title: "Loop Transformation Recipes for Code Generation and Auto-Tuning"
+  link: "https://link.springer.com/chapter/10.1007/978-3-642-13374-9_4"
+  authors:
+    - "Mary Hall"
+    - "Jacqueline Chame"
+    - "Chun Chen"
+    - "Jaewook Shin"
+    - "Gabe Rudy"
+  details: "Lecture Notes in Computer Science, 2010, Volume 5898, Languages and Compilers for Parallel Computing, Springer-Verlag, Pages 50-64."
+
+- title: "Autotuning and Specialization: Speeding up Nek5000 with Compiler Technology"
+  link: null
+  authors:
+    - "J. Shin"
+    - "M. W. Hall"
+    - "J. Chame"
+    - "C. Chen"
+    - "P. F. Fischer"
+    - "P. D. Hovland"
+  details: "(poster) SC’09, Nov. 2009"
+
+- title: "Autotuning and Specialization: Speeding up Matrix Multiply for Small Matrices with Compiler Technology"
+  link: "http://iwapt.org/2009/pdf/iwapt2009_shin.pdf"
+  authors:
+    - "Jaewook Shin"
+    - "Mary W. Hall"
+    - "Jacqueline Chame"
+    - "Chun Chen"
+    - "Paul D. Hovland"
+  details: "International Workshop on Automatic Performance Tuning, October, 2009"
+
+- title: "GPU Acceleration of the Generalized Interpolation Material Point Method"
+  link: "http://saahpc.ncsa.illinois.edu/09/papers/Chiang_paper.pdf"
+  authors:
+    - "W. Chiang"
+    - "M. DeLisi"
+    - "T. Hummel"
+    - "T. Prete"
+    - "K. Tew"
+    - "M. Hall"
+    - "P. Wallstedt"
+    - "J. Guilkey"
+  details: "Symposium on Application Accelerators for High Performance Computing, July, 2009."
+
+- title: "Assembling Large Mosaics of Electron Microscope Images using GPU"
+  link: "http://www.sci.utah.edu/publications/kannanuv09/Venkataraju_SAAHPC09.pdf"
+  authors:
+    - "Kannan Venkataraju"
+    - "Mark Kim"
+    - "Dan Gerszewski"
+    - "James R. Anderson"
+    - "Mary Hall"
+  details: "(poster paper) Symposium on Application Accelerators for High Performance Computing, July, 2009."
+
+- title: "An Integrated Framework for Parameter-based Optimization of Scientific Work flows"
+  link: "https://dl.acm.org/doi/abs/10.1145/1551609.1551638"
+  authors:
+    - "V. S. Kumar"
+    - "P. Sadayappan"
+    - "G. Mehta"
+    - "K. Vahi"
+    - "E. Deelman"
+    - "V. Ratnakar"
+    - "J. Kim"
+    - "Y. Gil"
+    - "M. Hall"
+    - "T. Kurc"
+    - "J. Saltz"
+  details: "Proceedings of the International Symposium on High Performance Distributed Computing, June, 2009."
+
+- title: "Model-Guided Autotuning of High-Productivity Languages for Petascale Computing"
+  link: "https://dl.acm.org/doi/abs/10.1145/1551609.1551611"
+  authors:
+    - "H. Zima"
+    - "M. Hall"
+    - "C. Chen"
+    - "J. Chame"
+  details: "In Proceedings of the International Symposium on High Performance Distributed Computing, June, 2009."
+
+- title: "A Scalable Autotuning Framework for Compiler Optimization"
+  link: "https://ieeexplore.ieee.org/abstract/document/5161054/"
+  authors:
+    - "A. Tiwari"
+    - "C. Chen"
+    - "J. Chame"
+    - "M. Hall"
+    - "J. K. Hollingsworth"
+  details: "In Proceedings of the International Parallel and Distributed Processing Symposium, May, 2009."
+
+- title: "HPC and Grid Computing for Integrative Biomedical Research"
+  link: "https://journals.sagepub.com/doi/abs/10.1177/1094342009106192"
+  authors:
+    - "T. Kurc"
+    - "S. Hastings"
+    - "V. Kumar"
+    - "S. Langella"
+    - "A. Sharma"
+    - "T. Pan"
+    - "S. Oster"
+    - "D. Ervin"
+    - "J. Permar"
+    - "S. Narayanan"
+    - "Y. Gil"
+    - "E. Deelman"
+    - "M. Hall"
+    - "J. Saltz"
+  details: "International Journal of High Performance Computing Applications, 2009."
+
+- title: "Compiler Research: The Next Fifty Years"
+  link: null
+  authors:
+    - "M. Hall"
+    - "D. Padua"
+    - "K. Pingali"
+  details: "Communications of the ACM, Feb. 2009."
+
+- title: "Computation reuse in domain-specific optimization of signal recognition"
+  link: "https://dl.acm.org/doi/abs/10.1145/1508128.1508190"
+  authors:
+    - "Melina Demertzi"
+    - "Pedro C. Diniz"
+    - "Mary W. Hall"
+    - "Anna C. Gilbert"
+    - "Yi Wang"
+  details: "(poster paper) In Proceeding of the ACM/SIGDA international symposium on Field programmable gate arrays (FPGA 09), Feb. 2009, p. 28"
+
+- title: "Evaluating Compiler Technology for Control-Flow Optimizations for Multimedia Extension Architectures"
+  link: "https://www.sciencedirect.com/science/article/pii/S0141933109000180"
+  authors:
+    - "J. Shin"
+    - "M. Hall"
+    - "J. Chame"
+  details: "Award paper invited from MSP 7 International Journal of Embedded Systems, 2009."
+
+- title: "PERI Auto-Tuning"
+  link: "https://iopscience.iop.org/article/10.1088/1742-6596/125/1/012089/meta"
+  authors:
+    - "David H. Bailey"
+    - "Jacqueline Chame"
+    - "Chun Chen"
+    - "Jack Dongarra"
+    - "Mary Hall"
+    - "Jeffrey K. Hollingsworth"
+    - "Paul Hovland"
+    - "Shirley Moore"
+    - "Keith Seymour"
+    - "Jaewook Shin"
+    - "Ananta Tiwari"
+    - "Sam Williams"
+    - "Haihang You"
+  details: "Journal of Physics: Conference Series, Vol. 125, 2008."
+
+- title: "Self-Configuring Applications for Heterogeneous Systems: Program Composition and Optimization Using Cognitive Techniques"
+  link: "https://ieeexplore.ieee.org/abstract/document/4483500/"
+  authors:
+    - "M. Hall"
+    - "Y. Gil"
+    - "R. Lucas"
+  details: "Proceedings of the IEEE, Special Issue on Cutting-Edge Computing, Vol. 96(5), May 2008."
+
+- title: "Model-Guided Performance Tuning of Parameter Values: A Case Study with Molecular Dynamics Visualization"
+  link: "https://ieeexplore.ieee.org/abstract/document/4536189/"
+  authors:
+    - "Y. Nelson"
+    - "B. Bansal"
+    - "M. Hall"
+    - "A. Nakano"
+    - "K. Lerman"
+  details: "Proceedings of the Workshop on High-Level Parallel Programming Models and Supportive Environments, held in conjunction with IPDPS 08, April, 2008."

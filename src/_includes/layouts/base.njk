@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ description or site.description }}">
+    <title>{% if title %}{{ title }} · {% endif %}{{ site.name }}</title>
+    <link rel="icon" href="/assets/images/cropped-Utah_Utes_-_U_logo.svg_-32x32.png" sizes="32x32">
+    <link rel="stylesheet" href="/css/site.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo-link" href="/" aria-label="{{ site.name }} home">
+          <img class="logo" src="{{ site.logo }}" alt="{{ site.name }}">
+        </a>
+        <nav aria-label="Primary navigation">
+          <ul>
+            <li><a href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a></li>
+            <li><a href="/pages/people.html"{% if page.url == '/pages/people.html' %} aria-current="page"{% endif %}>People</a></li>
+            <li><a href="/pages/publications.html"{% if page.url == '/pages/publications.html' %} aria-current="page"{% endif %}>Publications</a></li>
+            <li><a href="/pages/talks.html"{% if page.url == '/pages/talks.html' %} aria-current="page"{% endif %}>Talks</a></li>
+            <li><a href="/pages/tools.html"{% if page.url == '/pages/tools.html' %} aria-current="page"{% endif %}>Tools</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="content{% if wide %} content--wide{% endif %}">
+      {{ content | safe }}
+    </main>
+    <footer>CTOP · Kahlert School of Computing · University of Utah</footer>
+  </body>
+</html>

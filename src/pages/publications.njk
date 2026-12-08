@@ -1,0 +1,16 @@
+---
+title: Publications
+layout: layouts/page.njk
+permalink: /pages/publications.html
+wide: true
+---
+
+<ul>
+  {% for publication in publications %}
+    <li>
+      {% if publication.link %}<a href="{{ publication.link | escape }}">{{ publication.title | escape }}</a>{% else %}{{ publication.title | escape }}{% endif %}
+      — {{ publication.authors | join(", ") | escape }}.
+      {{ publication.details | escape }}
+    </li>
+  {% endfor %}
+</ul>
