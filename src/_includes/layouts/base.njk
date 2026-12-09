@@ -6,28 +6,25 @@
     <meta name="description" content="{{ description or site.description }}">
     <title>{% if title %}{{ title }} · {% endif %}{{ site.name }}</title>
     <link rel="icon" href="/assets/images/cropped-Utah_Utes_-_U_logo.svg_-32x32.png" sizes="32x32">
+    <link href="https://netdna.bootstrapcdn.com/twitter-bootstrap/2.3.2/css/bootstrap-combined.min.css" rel="stylesheet">
     <link rel="stylesheet" href="/css/site.css">
   </head>
   <body>
-    <header class="site-header">
-      <div class="header-inner">
-        <a class="logo-link" href="/" aria-label="{{ site.name }} home">
-          <img class="logo" src="{{ site.logo }}" alt="{{ site.name }}">
-        </a>
-        <nav aria-label="Primary navigation">
-          <ul>
-            <li><a href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a></li>
-            <li><a href="/pages/people.html"{% if page.url == '/pages/people.html' %} aria-current="page"{% endif %}>People</a></li>
-            <li><a href="/pages/publications.html"{% if page.url == '/pages/publications.html' %} aria-current="page"{% endif %}>Publications</a></li>
-            <li><a href="/pages/talks.html"{% if page.url == '/pages/talks.html' %} aria-current="page"{% endif %}>Talks</a></li>
-            <li><a href="/pages/tools.html"{% if page.url == '/pages/tools.html' %} aria-current="page"{% endif %}>Tools</a></li>
-          </ul>
-        </nav>
-      </div>
-    </header>
-    <main class="content{% if wide %} content--wide{% endif %}">
-      {{ content | safe }}
-    </main>
+    <div id="content">
+      <div class="masthead"><img src="{{ site.logo }}" alt="{{ site.name }}"></div>
+      <div class="navbar navbar-static-top"><div class="navbar-inner"><div class="container-fluid">
+        <a class="btn btn-navbar" data-toggle="collapse" data-target=".nav-collapse"><span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span></a>
+        <a class="brand" href="/"><span class="site-name">{{ site.name }}</span></a>
+        <div class="nav-collapse collapse"><ul class="nav pull-right top-menu">
+          <li{% if page.url == '/' %} class="active"{% endif %}><a href="/">Home</a></li>
+          <li{% if page.url == '/pages/people.html' %} class="active"{% endif %}><a href="/pages/people.html">People</a></li>
+          <li{% if page.url == '/pages/publications.html' %} class="active"{% endif %}><a href="/pages/publications.html">Publications</a></li>
+          <li{% if page.url == '/pages/talks.html' %} class="active"{% endif %}><a href="/pages/talks.html">Talks</a></li>
+          <li{% if page.url == '/pages/tools.html' %} class="active"{% endif %}><a href="/pages/tools.html">Tools</a></li>
+        </ul></div>
+      </div></div></div>
+      <main class="container-fluid legacy-content{% if wide %} content--wide{% endif %}"><div class="row-fluid"><div class="span1"></div><div class="span10">{{ content | safe }}</div></div></main>
+    </div>
     <footer>CTOP · Kahlert School of Computing · University of Utah</footer>
   </body>
 </html>

@@ -1,167 +1,30 @@
-:root {
-  --red: #cc0000;
-  --ink: #222;
-  --muted: #5c5c5c;
-  --line: #ddd;
-  --wash: #f6f6f6;
-}
-* {
-  box-sizing: border-box;
-}
-body {
-  margin: 0;
-  color: var(--ink);
-  font:
-    17px/1.65 system-ui,
-    -apple-system,
-    BlinkMacSystemFont,
-    "Segoe UI",
-    sans-serif;
-}
-.site-header {
-  border-bottom: 1px solid var(--line);
-  background: #fff;
-}
-.header-inner {
-  width: min(1120px, calc(100% - 2rem));
-  margin: auto;
-  padding: 1.2rem 0 0.9rem;
-}
-.logo-link {
-  display: block;
-  max-width: 620px;
-}
-.logo {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-nav {
-  margin-top: 1rem;
-  border-top: 1px solid var(--line);
-}
-nav ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.15rem 1.2rem;
-  margin: 0;
-  padding: 0.55rem 0 0;
-  list-style: none;
-}
-nav a {
-  color: var(--ink);
-  font-weight: 650;
-  text-decoration: none;
-}
-nav a:hover,
-nav a[aria-current="page"] {
-  color: var(--red);
-}
-.content {
-  width: min(900px, calc(100% - 2rem));
-  margin: 3.2rem auto 5rem;
-}
-.page-title {
-  margin-bottom: 2.2rem;
-  border-bottom: 3px solid var(--red);
-}
-h1,
-h2 {
-  line-height: 1.2;
-}
-h1 {
-  margin: 0 0 0.8rem;
-  font-size: clamp(2rem, 4vw, 3rem);
-}
-h2 {
-  margin-top: 2.4rem;
-  font-size: 1.65rem;
-}
-a {
-  color: #a40000;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.14em;
-}
-a:hover {
-  color: #6f0000;
-}
-.prose img {
-  max-width: 100%;
-  height: auto;
-}
-.prose li {
-  margin: 0.55rem 0;
-}
-.prose ol {
-  padding-left: 1.7rem;
-}
-.prose ul {
-  padding-left: 1.45rem;
-}
-.prose li img {
-  width: 100px;
-  margin-right: 0.5rem;
-  vertical-align: bottom;
-  border-radius: 3px;
-}
-.hero {
-  font-size: 1.1rem;
-}
-.hero h1 {
-  color: var(--red);
-}
-.news {
-  margin-top: 3.5rem;
-  padding: 1.5rem 1.8rem;
-  border-left: 4px solid var(--red);
-  background: var(--wash);
-}
-.news h2 {
-  margin: 0 0 0.3rem;
-}
-.news p {
-  margin: 0;
-  color: var(--muted);
-}
+@import url("https://fonts.googleapis.com/css?family=Merriweather:300,400|Open+Sans|Source+Code+Pro");
 
-.people {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-}
-
-.people-list {
-    display: flex;
-    flex-direction: column;
-    flex-wrap: wrap;
-}
-
-
-.people-list li {
-    list-style: none;
-    display: block;
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-}
-
-.people-list li img {
-    min-height: 100px;
-}
-
-
-footer {
-  padding: 1.5rem 1rem;
-  border-top: 1px solid var(--line);
-  color: var(--muted);
-  text-align: center;
-  font-size: 0.9rem;
-}
-@media (max-width: 560px) {
-  .content {
-    margin-top: 2rem;
-  }
-  nav ul {
-    gap: 0.3rem 1rem;
-  }
-}
+html, body { min-height: 100%; }
+body { color: #333; font: 16px/1.6 "PT Serif", Georgia, "Times New Roman", serif; }
+#content { min-height: calc(100vh - 56px); }
+.masthead { display: flex; justify-content: center; padding: 12px 0 3px; }
+.masthead img { max-width: min(760px, 88vw); height: auto; }
+.site-name { font-family: Monaco, Inconsolata, "Lucida Console", monospace; }
+.top-menu li a { font-weight: 700; }
+.legacy-content { padding: 10px 0 36px; }
+.page-header { border-bottom: 2px solid maroon; color: maroon; margin: 10px 10px 20px; padding: 5px; }
+.page-header h1 { border: 0; line-height: 1em; }
+h1, h2, h3, h4, h5, h6 { font-family: Baskerville, Garamond, Georgia, serif; font-weight: 400; line-height: 1.3em; }
+h1, h2, h3 { border-bottom: 1px solid #d3d3d3; }
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2.1rem; margin-top: 1.5em; }
+a { color: #3875d7; }
+.article-content, .hero, .news { font-size: 1.15em; line-height: 1.65; }
+.article-content p, .hero p { margin: 20px 0; }
+.article-content li { line-height: 1.7em; margin: 1px 0 1px 20px; }
+.article-content img { border: 2px solid #eee; max-width: 100%; padding: 5px; }
+.hero { max-width: 50em; margin: 0 auto; }
+.hero h1 { color: maroon; }
+.news { margin: 30px auto; max-width: 50em; }
+.people { display: flex; flex-wrap: wrap; justify-content: center; }
+.people-list { display: flex; flex-direction: column; }
+.people-list li { align-items: center; display: flex; list-style: none; }
+.people-list li img { height: 100px; margin-right: 10px; min-width: 100px; object-fit: cover; }
+footer { border-top: 1px solid rgba(0, 0, 0, .2); color: #666; font: .8em Calibri, Tahoma, Arial, sans-serif; padding: 14px; text-align: right; }
+@media (max-width: 767px) { .legacy-content { padding: 8px 18px 32px; } .page-header { margin-left: 0; } }
